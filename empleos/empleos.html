@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJobs - Encuentra tu próximo trabajo</title>
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="../styles/empleos.css">
+</head>
+<body>
+     <nav class="navbar">
+        <div class="navbar-caja">
+            <div class="navbar-logo">
+                <span class="logo-icono"><></span>
+                <span class="logo-texto">DevJobs</span>
+            </div>
+                       <ul class="navbar-menu">
+                <li><a href="../index.html">Buscar</a></li>
+                <li><a href="empleos.html">Empleos</a></li>
+                <li><a href="#empresas">Empresas</a></li>
+                <li><a href="#salarios">Salarios</a></li>
+            </ul>
+
+            <div class="navbar-usuario">
+                <div class="informacion-usuario">
+                    <img src="../mifotoxd.PNG" alt="mifotoxd" class="avatar">
+                    <span class="usuario">huanca tirado joseph gabriel</span>
+                </div>
+                <button class="boton primer-boton">Publicar empleo</button>
+                <button class="boton segundo-boton">Iniciar sesión</button>
+            </div>
+        </div>
+    </nav>
+
+<main class="contenido-empleos">
+        <section class="hero-empleos">
+            <div class="hero-caja">
+                <h1>Encuentra tu próximo trabajo</h1>
+                <p>Explora miles de oportunidades en el sector tecnológico.</p>
+                
+                <div class="barra-busqueda">
+                    <input type="text" placeholder="Buscar trabajos, empresas o habilidades" class="entrada-busqueda">
+                </div>
+
+                <div class="filtros">
+                    <button class="filtros-boton">Tecnología ▼</button>
+                    <button class="filtros-boton">Ubicación ▼</button>
+                    <button class="filtros-boton">Tipo de contrato ▼</button>
+                    <button class="filtros-boton">Nivel de experiencia ▼</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="resultados-section">
+            <div class="contenedor">
+                <h2 class="resultados-titulo">Resultados de búsqueda</h2>
+                
+                <div class="lista-empleos">
+                    <div class="tarjeta-empleo">
+                        <div class="empleo-contenido">
+                            <div class="empleo-info">
+                                <h3 class="empleo-titulo">Ingeniero de Software</h3>
+                                <p class="empleo-empresa">Tech Solutions Inc. | Remoto</p>
+                                <p class="empleo-descripcion">Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.</p>
+                            </div>
+                            <a href="../empleos/detalle-empleo.html" class="boton-aplicar">Aplicar</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-empleo">
+                        <div class="empleo-contenido">
+                            <div class="empleo-info">
+                                <h3 class="empleo-titulo">Analista de Datos</h3>
+                                <p class="empleo-empresa">Data Driven Co. | Ciudad de México</p>
+                                <p class="empleo-descripcion">Estamos buscando un analista de datos con experiencia en el manejo de grandes conjuntos de datos y herramientas de visualización. Se requiere conocimiento en SQL, Python y R.</p>
+                            </div>
+                            <a href="./detalle-empleo.html" class="boton-aplicar">Aplicar</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-empleo">
+                        <div class="empleo-contenido">
+                            <div class="empleo-info">
+                                <h3 class="empleo-titulo">Desarrollador de Aplicaciones Móviles</h3>
+                                <p class="empleo-empresa">Mobile Apps Ltd. | Guadalajara</p>
+                                <p class="empleo-descripcion">Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimientos en Swift, Kotlin y el desarrollo de interfaces de usuario.</p>
+                            </div>
+                            <a href="./detalle-empleo.html" class="boton-aplicar">Aplicar</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-empleo">
+                        <div class="empleo-contenido">
+                            <div class="empleo-info">
+                                <h3 class="empleo-titulo">Ingeniero de DevOps</h3>
+                                <p class="empleo-empresa">Cloud Services SA | Remoto</p>
+                                <p class="empleo-descripcion">Estamos buscando un ingeniero de DevOps con experiencia en la gestión de infraestructuras en la nube, automatización de procesos y herramientas de integración continua. Se requiere conocimiento en AWS, Azure o GCP.</p>
+                            </div>
+                            <a href="./detalle-empleo.html" class="boton-aplicar">Aplicar</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="paginacion">
+                    <a href="#" class="pagina-prev">&lt;</a>
+                    <a href="#" class="pagina activa">1</a>
+                    <a href="#" class="pagina">2</a>
+                    <a href="#" class="pagina">3</a>
+                    <a href="#" class="pagina">4</a>
+                    <a href="#" class="pagina">5</a>
+                    <a href="#" class="pagina-next">&gt;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-caja">
+            <p>&copy; 2025 DevJobs. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
